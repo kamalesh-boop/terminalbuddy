@@ -1,0 +1,31 @@
+# Virtual env
+venv/
+.venv/
+env/
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.eggs/
+dist/
+build/
+*.egg
+
+# IDE / OS
+.idea/
+.vscode/
+*.swp
+.DS_Store
+Thumbs.db
+
+# Local env secrets (use .env.example as template)
+.env
+.env.local
+
+# User-specific / test
+*.log
+.pytest_cache/
+.mypy_cache/
+htmlcov/

@@ -1,0 +1,26 @@
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[project]
+name = "terminalbuddy"
+version = "1.0.0"
+description = "AI-powered terminal assistant"
+requires-python = ">=3.11"
+dependencies = [
+  "typer>=0.9.0",
+  "rich>=13.0.0",
+  "groq>=0.4.0",
+  "ollama>=0.1.0",
+  "platformdirs>=4.0.0",
+  "pyperclip>=1.8.0",
+  "shellingham>=1.5.0",
+  "sqlite-utils>=3.35.0",
+]
+
+[project.scripts]
+# Must call run(), not app(), so argv is patched before Typer sees `tb "natural language"`.
+tb = "tb.main:run"
+
+[tool.hatch.build.targets.wheel]
+packages = ["tb"]
